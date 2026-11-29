@@ -224,7 +224,7 @@ def page(fname, title, desc, body):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0A0E16">
+<meta name="theme-color" content="#000000">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <meta property="og:type" content="website">
@@ -548,48 +548,8 @@ def articles():
     return page("articles.html", "Writing · Ahilya Sarnaik", "Technical security writing on AI agent security, reconnaissance and ISO 27001 vendor risk.", body)
 
 def about():
-    skills = [("Security operations","Splunk SPL, Sysmon, MITRE ATT&CK, Sigma, Wireshark, log analysis, digital forensics, alert triage"),
-              ("Cloud security (AWS)","IAM, STS, VPC, EC2, S3, CloudTrail, GuardDuty, Lambda, EventBridge, SNS, Athena, Terraform"),
-              ("Identity & access","Least-privilege IAM, ABAC, Open Policy Agent (Rego), capability tokens"),
-              ("AI security","Prompt injection, MCP tool poisoning, guardrails, PII redaction, OWASP LLM Top 10, MITRE ATLAS"),
-              ("Engineering","Python, Bash, PowerShell, FastAPI, Docker, Linux, GitHub Actions, pytest, Git"),
-              ("Governance & testing","ISO/IEC 27001, NIST CSF, threat modelling, OWASP Top 10, Nmap, Burp Suite, Metasploit")]
-    sk = "".join(f'<article class="card reveal"><h3>{e(t)}</h3><p>{e(d)}</p></article>' for t,d in skills)
-    body = f"""
-<section class="page-hero"><div class="container">
-<p class="eyebrow">About</p><h1>Ahilya Sarnaik</h1>
-<p class="lead">Cybersecurity engineer based in Dublin. I studied AI and machine learning, then cybersecurity, and I work where the two meet: detecting and responding to attacks in the cloud, and controlling what AI agents can do.</p>
-<div class="status"><span class="dot"></span>Stamp 1G · eligible to work full-time in Ireland, no sponsorship required</div>
-</div></section>
-<section class="section tight"><div class="container"><div class="split">
-<div><p class="kicker">Experience</p><div class="timeline">
-<div class="tl-item reveal"><div class="tl-when">2025 – present</div><div><h3>Independent AI &amp; cloud security research</h3><div class="org">Remote</div><ul>
-<li>Red-team LLM applications and AI agents for prompt injection, role spoofing and tool poisoning, documenting each attack, control and residual risk.</li>
-<li>Map AWS configurations and IAM policies to ISO/IEC 27001 Annex A controls with written remediation plans.</li>
-<li>Publish technical write-ups on Medium.</li></ul></div></div>
-<div class="tl-item reveal"><div class="tl-when">Jan – Jul 2025</div><div><h3>Cyber Forensic Intern</h3><div class="org">Excellent Cyber · Pune, India</div><ul>
-<li>Investigated security incidents using system logs, disk images and endpoint telemetry, and performed root-cause analysis.</li>
-<li>Explained forensic findings to clients in clear, non-technical terms.</li>
-<li>Wrote post-incident reports with recommendations, maintaining chain of custody for all evidence.</li></ul></div></div>
-</div>
-<p class="kicker" style="margin-top:48px">Education</p><div class="timeline">
-<div class="tl-item reveal"><div class="tl-when">Sep 2025 – Oct 2026</div><div><h3>MSc Cybersecurity · 2:1</h3><div class="org">National College of Ireland, Dublin</div><ul><li>Cloud security, SOC operations, malware analysis, AI/ML in cybersecurity. Thesis: adaptive honeypot architecture.</li></ul></div></div>
-<div class="tl-item reveal"><div class="tl-when">2021 – 2025</div><div><h3>BTech Computer Science (AI &amp; ML) · CGPA 8.7</h3><div class="org">KIT's College of Engineering (Autonomous), Kolhapur</div></div></div>
-</div></div>
-<div class="panel reveal"><div class="panel-label"><span>Certifications &amp; achievements</span></div><ul class="list-plain">
-<li><span>CompTIA Security+</span><span><span class="badge">exam Dec 2026</span></span></li>
-<li><span>ISO/IEC 27001 Information Security Associate · SkillFront</span><span>Feb 2026</span></li>
-<li><span>AWS Academy Graduate: Cloud Foundations; ML Foundations</span><span>Jan 2024</span></li>
-<li><span>Cyber Security Management Job Simulation · ANZ (Forage)</span><span>Apr 2024</span></li>
-<li><span>TryHackMe, 40+ rooms</span><span><span class="badge ok">Top 3%</span></span></li>
-</ul><hr style="margin:18px 0"><div class="panel-label"><span>Community</span></div><ul class="list-plain">
-<li><span>Volunteer, women-in-cybersecurity events</span><span>Dublin</span></li>
-<li><span>Volunteer, Society of Women Engineers student events</span><span>Kolhapur</span></li>
-</ul></div>
-</div></div></section>
-<section class="section alt"><div class="container"><div class="section-heading"><div><p class="kicker">Skills</p><h2>Technical toolkit</h2></div></div><div class="grid three">{sk}</div></div></section>
-{CTA}"""
-    return page("about.html", "About · Ahilya Sarnaik", "Experience, education, skills and certifications of Dublin-based cybersecurity engineer Ahilya Sarnaik.", body)
+    body = "\n<section class=\"page-hero\"><div class=\"container\">\n<p class=\"eyebrow\">About / Dublin, Ireland</p><h1>Ahilya Sarnaik</h1>\n<p class=\"lead\">Cybersecurity professional with an MSc in Cybersecurity and a background in Artificial Intelligence and Machine Learning. I explore security operations, cloud infrastructure, digital forensics and application security through practical engineering and research.</p>\n<div class=\"status\"><span class=\"dot\"></span>Open to early-career cybersecurity opportunities in Ireland</div>\n<div class=\"about-facts\"><div><strong>826/900</strong><span>CompTIA Security+ · SY0-701</span></div><div><strong>2:1</strong><span>MSc Cybersecurity</span></div><div><strong>Top 5%</strong><span>TryHackMe · Nov 2026</span></div></div>\n</div></section>\n<section class=\"section tight\"><div class=\"container\"><div class=\"split\">\n<div><p class=\"kicker\">Professional experience</p><div class=\"timeline\">\n<div class=\"tl-item\"><div class=\"tl-when\">Jan – Jul 2025</div><div><h3>Cyber Forensic Intern</h3><div class=\"org\">Excellent Cyber · Pune, India</div><ul><li>Investigated security incidents using system logs, disk images and endpoint telemetry.</li><li>Explained forensic findings to clients in clear, non-technical terms.</li><li>Prepared incident reports and maintained evidence chain of custody.</li></ul></div></div></div>\n<p class=\"kicker\">Education</p><div class=\"timeline\">\n<div class=\"tl-item\"><div class=\"tl-when\">Sep 2025 – Oct 2026</div><div><h3>MSc Cybersecurity · 2:1</h3><div class=\"org\">National College of Ireland, Dublin</div><p class=\"muted\">Cloud security, SOC operations and AI/ML in cybersecurity. Thesis: adaptive honeypot architecture.</p></div></div>\n<div class=\"tl-item\"><div class=\"tl-when\">2021 – 2025</div><div><h3>BTech Computer Science (AI &amp; ML)</h3><div class=\"org\">KIT's College of Engineering (Autonomous), Kolhapur</div></div></div></div></div>\n<div class=\"panel\"><div class=\"panel-label\">Certifications</div><ul class=\"list-plain\"><li><span>CompTIA Security+ (SY0-701)</span><span>Nov 2026</span></li><li><span>ISO/IEC 27001 Information Security Associate · SkillFront</span><span>Feb 2026</span></li></ul>\n<div class=\"panel-label\">Training &amp; achievements</div><ul class=\"list-plain\"><li><span>AWS Academy · Cloud Foundations and ML Foundations</span><span>Jan 2024</span></li><li><span>ANZ Cyber Security Management Job Simulation · Forage</span><span>Apr 2024</span></li><li><span>TryHackMe · 71 rooms</span><span>Nov 2026</span></li></ul>\n<div class=\"panel-label\">Community</div><ul class=\"list-plain\"><li>Women-in-cybersecurity events · Dublin</li><li>Society of Women Engineers student events · Kolhapur</li></ul></div>\n</div></div></section>\n<section class=\"section tight\"><div class=\"container\"><p class=\"kicker\">Applied skills</p><h2>Technical toolkit</h2><p class=\"muted\">Expand a domain to see technologies and related work.</p><div class=\"about-skills\">\n<details><summary>Security operations</summary><p>Splunk SPL, Sysmon, Sigma, MITRE ATT&amp;CK, Wireshark</p><p><a class=\"text-link\" href=\"projects.html\">SOC Home Lab and Tripwire →</a></p></details>\n<details><summary>Cloud &amp; identity</summary><p>AWS IAM, CloudTrail, Lambda, OIDC, Terraform</p><p><a class=\"text-link\" href=\"projects.html\">CloudTwin-R and Tripwire →</a></p></details>\n<details><summary>AI &amp; engineering</summary><p>Python, machine learning, Docker, Linux, Git, FastAPI</p><p><a class=\"text-link\" href=\"projects.html\">Adaptive Honeypot and AI security projects →</a></p></details>\n<details><summary>Application security &amp; governance</summary><p>Burp Suite, Nmap, OWASP Top 10, ISO/IEC 27001, NIST CSF</p><p><a class=\"text-link\" href=\"projects.html\">Endpoint &amp; API Lab and PaymentLab →</a></p></details>\n</div></div></section>\n<section class=\"section tight\"><div class=\"container\"><p class=\"kicker\">Independent engineering</p><h2>Learning by building</h2><p class=\"lead\">My personal projects explore detection engineering, cloud identity, application security and AI security. I use controlled environments to test assumptions and document results.</p><div class=\"actions\"><a class=\"btn secondary\" href=\"projects.html\">Explore projects</a><a class=\"btn secondary\" href=\"research.html\">Research</a></div></div></section>\n<section class=\"section tight\"><div class=\"container\"><div class=\"callout\"><div><p class=\"kicker\">Open to opportunities</p><h2>Let's connect.</h2><p class=\"muted\">Interested in graduate and early-career security operations, cybersecurity consulting, cloud security and security engineering roles.</p></div><div class=\"actions\"><a class=\"btn primary\" href=\"mailto:ahilyasarnaik12@gmail.com\">Email me</a><a class=\"btn secondary\" href=\"resume.pdf\">Download CV</a></div></div></div></section>\n"
+    return page("about.html", "About · Ahilya Sarnaik", "Experience, education, skills and certifications of Dublin-based cybersecurity engineer Ahilya Sarnaik.", body).replace('<main id="main">', '<main id="main" class="about-page">')
 
 README = f"""# Ahilya Sarnaik: Cybersecurity Portfolio
 
