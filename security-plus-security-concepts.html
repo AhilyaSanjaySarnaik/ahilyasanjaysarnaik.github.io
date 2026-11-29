@@ -1,29 +1,23 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fundamental Security Concepts · Security+ Study</title><link rel="stylesheet" href="assets/css/style.css"></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="container nav-wrap">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0A0E16"><title>Fundamental Security Concepts · Security+ Study</title><meta name="description" content="Security+ SY0-701 objective 1.2: Summarise fundamental security concepts."><link rel="stylesheet" href="assets/css/style.css"></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="container nav-wrap">
 <a class="brand" href="index.html"><span class="brand-mark">AS</span>Ahilya Sarnaik</a>
 <button class="menu" type="button" aria-controls="primary-nav" aria-expanded="false">Menu</button>
-<nav id="primary-nav" aria-label="Primary"><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="ai-lab.html">AI Security</a><a href="research.html">Research</a><a href="articles.html">Writing</a><a href="security-plus.html">Security+ Study</a><a href="about.html">About</a><a class="nav-cv" href="resume.pdf" target="_blank" rel="noopener">Download CV</a></nav>
+<nav id="primary-nav" aria-label="Primary"><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="ai-lab.html">AI Security</a><a href="research.html">Research</a><a href="articles.html">Writing</a><a href="security-plus.html" aria-current="page">Security+ Study</a><a href="about.html">About</a><a class="nav-cv" href="resume.pdf" target="_blank" rel="noopener">Download CV</a></nav>
 </div></header>
-<main id="main"><section class="hero"><div class="container"><p><a class="text-link" href="security-plus.html">Security+ Study</a> / <a class="text-link" href="security-plus-domain-1.html">Domain 1</a></p><p class="eyebrow">Objective 1.2</p><h1>Fundamental Security Concepts</h1><p class="muted">Study notes in preparation.</p></div></section><section class="section"><div class="container"><div class="grid"><article class="card"><h2>CIA triad</h2>
-<!-- Add your personal study notes here. -->
-<p class="muted">Notes coming soon.</p></article>
-<article class="card"><h2>Non-repudiation</h2>
-<!-- Add your personal study notes here. -->
-<p class="muted">Notes coming soon.</p></article>
-<article class="card"><h2>Authentication, authorization and accounting</h2>
-<!-- Add your personal study notes here. -->
-<p class="muted">Notes coming soon.</p></article>
-<article class="card"><h2>Gap analysis</h2>
-<!-- Add your personal study notes here. -->
-<p class="muted">Notes coming soon.</p></article>
-<article class="card"><h2>Zero Trust</h2>
-<!-- Add your personal study notes here. -->
-<p class="muted">Notes coming soon.</p></article>
-<article class="card"><h2>Physical security</h2>
-<!-- Add your personal study notes here. -->
-<p class="muted">Notes coming soon.</p></article>
-<article class="card"><h2>Deception and disruption technologies</h2>
-<!-- Add your personal study notes here. -->
-<p class="muted">Notes coming soon.</p></article></div><div class="actions"><a class="btn secondary" href="security-plus-domain-1.html">All Domain 1 topics</a><a class="btn primary" href="security-plus-change-management.html">Next objective →</a></div></div></section></main><footer class="footer"><div class="container">
+<main id="main"><section class="hero"><div class="container"><p class="crumbs"><a class="text-link" href="security-plus.html">Security+ Study</a> / <a class="text-link" href="security-plus-domain-1.html">Domain 1: General Security Concepts</a></p><p class="eyebrow">Objective 1.2</p><h1>Fundamental Security Concepts</h1><p class="lead">Summarise fundamental security concepts.</p></div></section><section class="section"><div class="container"><div class="grid"><article class="card study-card"><h2>CIA triad</h2><p>The three core goals of information security.</p><ul><li><strong>Confidentiality</strong> – only authorised people see the data (encryption, access control).</li><li><strong>Integrity</strong> – data is not altered without detection (hashing, digital signatures).</li><li><strong>Availability</strong> – systems and data are there when needed (redundancy, backups, DDoS protection).</li></ul>
+<!-- Add your personal study notes below this line. -->
+<p class="my-notes faint">My notes: coming soon.</p></article><article class="card study-card"><h2>Non-repudiation</h2><p>Proof that a specific party performed an action, so they cannot later deny it.</p><ul><li>Achieved with digital signatures: only the private-key holder could have signed.</li><li>Provides integrity and proof of origin together.</li></ul><p class="exam-tip"><strong>Exam tip:</strong> Hashing alone gives integrity, not non-repudiation.</p>
+<!-- Add your personal study notes below this line. -->
+<p class="my-notes faint">My notes: coming soon.</p></article><article class="card study-card"><h2>Authentication, authorization and accounting (AAA)</h2><p>The framework for controlling access.</p><ul><li><strong>Authentication</strong> – proving who you are (password, certificate, biometric).</li><li><strong>Authorization</strong> – what you are allowed to do once identified.</li><li><strong>Accounting</strong> – recording what you did (logs, session records).</li><li>Applies to people and to systems: devices can authenticate with certificates; agents and services need authorization models too.</li><li>Common AAA servers: RADIUS, TACACS+.</li></ul>
+<!-- Add your personal study notes below this line. -->
+<p class="my-notes faint">My notes: coming soon.</p></article><article class="card study-card"><h2>Gap analysis</h2><p>Comparing the current security posture with a target state or framework (e.g. ISO 27001, NIST CSF).</p><ul><li>Identify where you are, define where you need to be, document the gaps.</li><li>Output is a prioritised remediation plan.</li></ul>
+<!-- Add your personal study notes below this line. -->
+<p class="my-notes faint">My notes: coming soon.</p></article><article class="card study-card"><h2>Zero Trust</h2><p>‘Never trust, always verify’: no implicit trust based on network location.</p><ul><li><strong>Control plane</strong> – adaptive identity, threat scope reduction, policy-driven access control, Policy Engine and Policy Administrator.</li><li><strong>Data plane</strong> – implicit trust zones, subject/system, Policy Enforcement Point (PEP).</li><li>Every request is authenticated, authorised and continuously evaluated.</li></ul><p class="exam-tip"><strong>Exam tip:</strong> The Policy Engine decides, the Policy Administrator communicates the decision, the PEP enforces it.</p>
+<!-- Add your personal study notes below this line. -->
+<p class="my-notes faint">My notes: coming soon.</p></article><article class="card study-card"><h2>Physical security</h2><p>Protecting sites, people and hardware.</p><ul><li>Bollards, access control vestibules (mantraps), fencing, lighting.</li><li>Video surveillance, security guards, access badges.</li><li>Sensors: infrared, pressure, microwave, ultrasonic.</li></ul>
+<!-- Add your personal study notes below this line. -->
+<p class="my-notes faint">My notes: coming soon.</p></article><article class="card study-card"><h2>Deception and disruption technologies</h2><p>Tools that lure and expose attackers.</p><ul><li><strong>Honeypot</strong> – a decoy system. <strong>Honeynet</strong> – a network of them.</li><li><strong>Honeyfile</strong> – a bait file that alerts when opened.</li><li><strong>Honeytoken</strong> – fake credentials or data that trigger an alert when used.</li></ul>
+<!-- Add your personal study notes below this line. -->
+<p class="my-notes faint">My notes: coming soon.</p></article></div><div class="actions"><a class="btn secondary" href="security-plus-security-controls.html">← 1.1 Security Controls</a><a class="btn secondary" href="security-plus-domain-1.html">All Domain 1 topics</a><a class="btn primary" href="security-plus-change-management.html">1.3 Change Management →</a></div><p class="muted">Independent study notes, not affiliated with or endorsed by CompTIA. Summaries follow the public SY0-701 exam objectives; no exam questions are reproduced.</p></div></section></main><footer class="footer"><div class="container">
 <span>© 2026 Ahilya Sarnaik · Dublin, Ireland</span>
 <nav aria-label="Elsewhere"><a href="mailto:ahilyasarnaik12@gmail.com">ahilyasarnaik12@gmail.com</a><a href="https://github.com/AhilyaSanjaySarnaik" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/ahilyacyber/" target="_blank" rel="noopener">LinkedIn</a><a href="https://medium.com/@ahilya_Cyber" target="_blank" rel="noopener">Medium</a></nav>
 </div></footer>

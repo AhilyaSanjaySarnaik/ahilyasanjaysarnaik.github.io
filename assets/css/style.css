@@ -293,3 +293,11 @@ hr{border:0;border-top:1px solid var(--line);margin:8px 0}
 .hero-grid>*,.split>*,.case>*,.case-visual,.feature-card>*,.fc-visual,.panel,.card{min-width:0}
 .fc-visual>.diagram-wrap{max-width:100%}
 .footer nav{flex-wrap:wrap;gap:10px 20px}
+/* Security+ study pages */
+.study-card h2{font-size:21px}
+.study-card ul{margin:0;padding-left:18px;color:var(--muted);font-size:14.5px;display:grid;gap:6px}
+.study-card li strong{color:var(--text,inherit)}
+.exam-tip{font-size:14px;border-left:3px solid var(--line-2);padding:8px 12px;background:var(--surface-2);border-radius:6px}
+.my-notes{font-size:13px;border-top:1px dashed var(--line);padding-top:10px;margin-top:auto}
+.crumbs{font-size:14px}
+.section .actions + .muted{margin-top:22px;font-size:13px}
