@@ -444,7 +444,6 @@ def index():
 <li><span>MSc Cybersecurity, National College of Ireland</span><span>2:1 · 2026</span></li>
 <li><span>BTech Computer Science (AI &amp; ML)</span><span>8.7 CGPA</span></li>
 <li><span>Cyber Forensic Intern, Excellent Cyber</span><span>Jan–Jul 2025</span></li>
-<li><span>Poster, AICS 2026</span><span>concept drift</span></li>
 <li><span>ISO/IEC 27001 Information Security Associate</span><span>Feb 2026</span></li>
 <li><span>CompTIA Security+</span><span><span class="badge">Dec 2026</span></span></li>
 </ul></div>
@@ -502,17 +501,7 @@ def research():
 <p class="eyebrow">Research</p><h1>Where defences drift, adapt or fail.</h1>
 <p class="lead">My research asks practical questions about detection systems: what happens when the data changes, when attackers fingerprint the defence, or when training data isn't evenly spread.</p>
 </div></section>
-<section class="section tight"><div class="container">
-<div class="panel reveal" style="padding:36px">
-<div class="case-meta" style="margin-bottom:14px"><span class="cat">Poster · AICS 2026</span><span>Malware detection</span></div>
-<h2 style="font-size:clamp(1.5rem,2.6vw,2rem)">Adaptive retraining for malware detection under concept drift</h2>
-<p class="lead" style="margin-top:14px">Does ADWIN-triggered retraining beat a fixed schedule for detecting malicious Chrome extensions as the ecosystem changes?</p>
-<div class="grid three" style="margin-top:28px">
-<div><p class="kicker" style="margin-bottom:8px">Finding</p><p class="muted">Adaptive timing did not consistently beat evenly spaced retraining at the same frequency.</p></div>
-<div><p class="kicker" style="margin-bottom:8px">Trade-off</p><p class="muted">During a major ecosystem shift it caught more malware, but at the cost of substantially more analyst alerts.</p></div>
-<div><p class="kicker" style="margin-bottom:8px">Takeaway</p><p class="muted">Retraining frequency, training data and alert cost matter as much as how clever the schedule is.</p></div>
-</div></div>
-</div></section>
+
 <section class="section tight"><div class="container"><div class="grid">
 <article class="card reveal"><div class="fc-meta">MSc thesis · Sep 2026</div><h3>{e(hp['title'])}</h3><p>{e(hp['problem'])}</p>{hp['results']()}<a class="text-link" href="projects.html#adaptive-honeypot">Case study →</a></article>
 <article class="card reveal"><div class="fc-meta">ML security · 2026</div><h3>{e(fd['title'])}</h3><p>{e(fd['problem'])}</p>{fd['results']()}<a class="text-link" href="projects.html#federated-ids">Details →</a></article>
@@ -522,11 +511,10 @@ def research():
 <section class="section tight"><div class="container"><div class="section-heading"><div><p class="kicker">Publications</p><h2>Published work</h2></div></div>
 <div class="panel reveal"><ul class="list-plain">
 <li><span><strong>Intelligent violence detection</strong>, first author. International Journal for Multidisciplinary Research (IJFMR), Vol 7, Issue 3. <a class="text-link external" href="https://doi.org/10.36948/ijfmr.2025.v07i03.44243" target="_blank" rel="noopener">DOI</a></span><span>2025</span></li>
-<li><span><strong>Adaptive retraining for malware detection under concept drift</strong>, poster presentation, AICS</span><span>2026</span></li>
 </ul></div></div></section>
 {CTA}"""
     return page("research.html", "Research · Ahilya Sarnaik",
-                "Security research: concept drift in malware detection (AICS 2026), adaptive honeypots, federated intrusion detection, Pykspa trojan analysis.", body)
+                "Security research: adaptive honeypots, federated intrusion detection, Pykspa trojan analysis.", body)
 
 def articles():
     topics = [("cpu","AI agent security","Prompt injection, tool authorization and MCP trust boundaries, written from building and attacking SupervisorGuard and the agentic firewall."),
@@ -565,7 +553,7 @@ Static, responsive portfolio for GitHub Pages. No build step or JS dependencies;
 - `index.html`: home with security-events console, metrics and featured case studies
 - `projects.html`: eight case studies with architecture diagrams and results, filterable
 - `ai-lab.html`: AI agent security and threat-coverage matrix
-- `research.html`: AICS 2026, thesis, federated IDS, Pykspa, publications
+- `research.html`: thesis, federated IDS, Pykspa, publications
 - `articles.html`: writing (Medium)
 - `about.html`: experience, education, certifications, skills
 
